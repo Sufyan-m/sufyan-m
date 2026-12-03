@@ -1,134 +1,159 @@
-
 <div align="center">
 
+# Sufyan
 
-# Hey, I'm Sufyan 👋
-<div align="center">
+**ICS Student · Python Developer**
 
-
-
-
-`ICS Student` · `Python Developer`
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=17&duration=3500&pause=1400&color=58A6FF&center=true&vCenter=true&width=720&lines=Python+Development+%2F%2F+Automation;Building+Software+To+Solve+Practical+Problems;Understanding+Systems+Beyond+The+Surface;Experimenting.+Debugging.+Improving.;Learning+By+Building%2C+Not+Just+Reading." alt="Developer introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=3400&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&lines=Python+Development+%2F+Automation;Building+Practical+Software;Understanding+Systems+Beyond+The+Surface;Experimenting.+Debugging.+Improving.;Learning+Through+Implementation." alt="Sufyan — Python Developer" />
 
 <br/>
 
-**I build, experiment, and turn ideas into practical software.**
+<sub>Learning by building, experimenting, and understanding.</sub>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Sufyan-m">
-  <img src="https://img.shields.io/badge/GitHub-Sufyan--m-181717?style=flat-square&logo=github" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Sufyan--m-161B22?style=flat-square&logo=github&logoColor=F0F6FC" alt="GitHub"/>
 </a>
 <a href="https://www.python.org/">
-  <img src="https://img.shields.io/badge/Python-Primary%20Language-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Primary_Language-Python-161B22?style=flat-square&logo=python&logoColor=58A6FF" alt="Python"/>
 </a>
-<a href="https://git-scm.com/">
-  <img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<a href="https://www.instagram.com/sufyan__here__/">
+  <img src="https://img.shields.io/badge/Instagram-sufyan____here____-161B22?style=flat-square&logo=instagram&logoColor=8B949E" alt="Instagram"/>
 </a>
 
 </div>
 
 ---
 
-
-<div align="center">
-
 ## About
 
-I'm an ICS student working towards becoming a skilled software developer, with Python as my primary language.
+I am an ICS student from Pakistan and an aspiring Python developer. Rather than only following tutorials, I prefer learning through implementation—building small, practical tools, experimenting with unfamiliar libraries, and debugging until I understand how things work beneath the surface.
 
-I enjoy understanding how software works beneath the surface, breaking problems into smaller parts, and turning what I learn into working projects.
+### Engineering Interests
 
-**My current interests include:**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Python &amp; Automation</strong><br/>
+      <sub>Writing scripts, desktop utilities, and CLI tools to solve everyday problems and reduce repetitive work.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>APIs &amp; Web Scraping</strong><br/>
+      <sub>Integrating external services, handling structured data, and understanding how systems communicate.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Software Engineering Fundamentals</strong><br/>
+      <sub>Practicing clean code structure, debugging workflows, version control, and problem decomposition.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>AI &amp; Open Source</strong><br/>
+      <sub>Exploring intelligent automation and studying real-world codebases to learn collaborative development.</sub>
+    </td>
+  </tr>
+</table>
 
-**Python Development** · Writing practical programs and utilities.
-
-**Automation** · Reducing repetitive work through code.
-
-**Software Engineering** · Understanding application structure, logic, and development workflows.
-
-**APIs & AI** · Exploring how different systems communicate and work together.
-
-**Problem Solving** · Improving logical thinking through implementation and debugging.
-
-I learn by building, testing, breaking things, and figuring out why they work.
-
-</div>
+---
 
 ## Technical Stack
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,windows&theme=dark" alt="Technologies and development tools"/>
-
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,windows&theme=dark" alt="Python, Git, GitHub, VS Code, Windows" />
 </div>
 
-| Area | Current Focus |
-|:--|:--|
-| Language | Python |
-| Version Control | Git, GitHub |
-| Development Environment | VS Code, Windows |
-| Exploring | Automation, APIs, AI |
-| Core Skills | Problem Solving, Debugging, Programming Fundamentals |
+<br/>
 
-## Development Focus
+| Layer | Tools &amp; Focus |
+| :--- | :--- |
+| **Currently Using** | Python · Git · GitHub · VS Code · Windows |
+| **Exploring** | Desktop GUIs (CustomTkinter) · REST APIs · CLI Tooling · Automation Scripting |
+| **Interested In** | Web Scraping · Intelligent Automation &amp; AI Workflows · Open Source Contribution |
+
+---
+
+## How I Approach Development
 
 ```text
-01  Build       →  Practical Python projects
-02  Understand  →  Programming concepts and systems
-03  Experiment  →  APIs, automation and integrations
-04  Improve     →  Code structure, debugging and logic
+  [01] BUILD        ──▶  Turn small, practical ideas into working Python programs
+  [02] UNDERSTAND   ──▶  Trace behavior beneath the surface instead of guessing
+  [03] EXPERIMENT   ──▶  Test unfamiliar libraries, APIs, and alternative approaches
+  [04] IMPROVE      ──▶  Debug, refactor structure, and carry lessons into the next build
 ```
 
-## Open Source
+---
 
-I'm interested in becoming an active part of the open-source community.
+## Selected Projects
 
-My focus is on understanding existing codebases, learning collaborative development workflows, and eventually contributing useful fixes, improvements, and features.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sufyan-m/folder-organizer-gui"><strong>folder-organizer-gui</strong></a><br/>
+      <sub>Dark-mode Windows desktop app built with Python and CustomTkinter that sorts messy folders into categorized subfolders with drag-and-drop and 1-click undo.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sufyan-m/free-public-apis-hub"><strong>free-public-apis-hub</strong></a><br/>
+      <sub>Curated and tested collection of 48+ free, keyless public APIs across dev tools, weather, crypto, and more, paired with a live Python CLI tester.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sufyan-m/PyDesk-Toolkit."><strong>PyDesk-Toolkit.</strong></a><br/>
+      <sub>Collection of Python desktop automation utilities for everyday PC tasks, including a Bulk File Renamer, Desktop Cleaner Bot, and Shutdown/Sleep Timer.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sufyan-m/Currency-Converter"><strong>Currency-Converter</strong></a><br/>
+      <sub>Python currency converter integrating ExchangeRate-API to fetch live exchange rates and convert currencies in real time.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="right">
+  <sub>More experiments and practice builds in <a href="https://github.com/Sufyan-m/python-mini-projects">python-mini-projects</a> and <a href="https://github.com/Sufyan-m?tab=repositories">all repositories</a>.</sub>
+</p>
+
+---
+
+## Open Source &amp; Activity
+
+I am working toward contributing to open-source software by reading existing codebases, practicing clean Git and GitHub workflows, and learning how collaborative projects are structured and maintained.
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Sufyan-m/Sufyan-m/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution graph animation"/>
-
+  <img src="https://raw.githubusercontent.com/Sufyan-m/Sufyan-m/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution grid animation" />
 </div>
+
+---
 
 ## GitHub Analytics
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sufyan-m&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true" alt="GitHub statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sufyan-m&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Sufyan-m&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
-
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sufyan-m&theme=github_dark" alt="Sufyan-m GitHub Stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sufyan-m&theme=github_dark" alt="Sufyan-m Top Languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Sufyan-m&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" alt="Sufyan-m Contribution Streak" />
 </div>
+
+---
 
 ## Currently Learning
 
-- Python programming and deeper language fundamentals
-- Problem decomposition and algorithmic thinking
-- Git workflows and collaborative development
-- Python automation and API integration
-- Writing maintainable and structured code
+- **Python Fundamentals** — Deeper language mechanics, standard library modules, and cleaner program design
+- **Automation &amp; APIs** — Building reliable CLI utilities, desktop scripts, and external API integrations
+- **Problem Solving** — Breaking down problems systematically and debugging edge cases
+- **Engineering Workflows** — Version control discipline with Git, readable documentation, and maintainable structure
+
+---
 
 ## Connect
 
 <div align="center">
-
-<a href="https://github.com/Sufyan-m">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.instagram.com/sufyan__here__/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<br/><br/>
-
-<sub>Designed around curiosity, consistency, and building things that work.</sub>
-
+  <a href="https://github.com/Sufyan-m">
+    <img src="https://img.shields.io/badge/GitHub-Sufyan--m-161B22?style=flat-square&logo=github&logoColor=F0F6FC" alt="GitHub"/>
+  </a>
+  <a href="https://www.instagram.com/sufyan__here__/">
+    <img src="https://img.shields.io/badge/Instagram-sufyan____here____-161B22?style=flat-square&logo=instagram&logoColor=58A6FF" alt="Instagram"/>
+  </a>
+  <br/><br/>
+  <sub>Built with curiosity, consistency, and code that works.</sub>
 </div>
