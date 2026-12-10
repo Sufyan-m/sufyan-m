@@ -1,8 +1,8 @@
 # Sufyan
 
-**ICS Student · Aspiring Python Developer · Pakistan**
+**ICS Student · Python Developer · Aspiring Software Engineer**
 
-> I learn by building, experimenting, and understanding how things work beneath the surface.
+> Building practical Python projects while exploring backend engineering, APIs, automation, and AI-powered applications.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sufyan--m-161B22?style=flat-square&logo=github&logoColor=F0F6FC)](https://github.com/Sufyan-m)
 [![Python](https://img.shields.io/badge/Primary%20Language-Python-161B22?style=flat-square&logo=python&logoColor=58A6FF)](https://www.python.org/)
@@ -10,51 +10,47 @@
 
 ## About me
 
-I’m an ICS student from Pakistan and an aspiring Python developer. I prefer learning through implementation: building practical tools, trying unfamiliar libraries, and debugging until I understand what’s happening—not just copying a tutorial.
+I'm a self-taught Python developer and ICS student from Pakistan. I enjoy learning by building real-world projects, experimenting with new technologies, and contributing to open source. I'm currently strengthening my Python and backend development skills while exploring AI-powered applications.
 
-I’m especially interested in Python automation, desktop utilities, APIs, and the fundamentals behind reliable software.
+My interests include Python development, backend engineering, REST API integration, web scraping, automation, and practical AI applications.
 
-## What I’m working with
+## Skills & tools
 
-| Focus | Tools and topics |
-| --- | --- |
-| **Using** | Python · Git · GitHub · VS Code · Windows |
-| **Exploring** | CustomTkinter · REST APIs · CLI tools · Automation scripting |
-| **Interested in** | Web scraping · AI-assisted workflows · Open source |
+- **Languages:** Python
+- **APIs & data:** REST API integration, web scraping with BeautifulSoup
+- **Desktop apps:** Tkinter, CustomTkinter
+- **Developer tools:** Git, GitHub
 
 ## Featured projects
 
-### [Folder Organizer GUI](https://github.com/Sufyan-m/folder-organizer-gui)
-A dark-mode Windows desktop app built with Python and CustomTkinter. Organizes files into categorized folders, with drag-and-drop and one-click undo.
+### DocSage — Flagship Project
+A local-first PDF question-answering application featuring PDF processing, SQLite FTS5, BM25 retrieval, source citations, and integrations with multiple AI providers.
 
 ### [Free Public APIs Hub](https://github.com/Sufyan-m/free-public-apis-hub)
-A curated, tested collection of 48+ free, keyless public APIs, paired with a Python CLI tester.
+A curated collection of keyless public APIs, with documentation and a CLI testing tool. I also contribute to maintaining and improving the repository.
 
-### [PyDesk Toolkit](https://github.com/Sufyan-m/PyDesk-Toolkit.)
-A collection of Python desktop utilities for everyday PC tasks, including a bulk file renamer, desktop cleaner, and shutdown/sleep timer.
+### [Folder Organizer GUI](https://github.com/Sufyan-m/folder-organizer-gui)
+A Python desktop application built with CustomTkinter for organizing files, featuring drag-and-drop and undo functionality.
 
 ### [Currency Converter](https://github.com/Sufyan-m/Currency-Converter)
-A Python currency converter that uses ExchangeRate-API to fetch live exchange rates.
+A Python application that integrates exchange-rate APIs to convert currencies.
 
-More experiments: [python-mini-projects](https://github.com/Sufyan-m/python-mini-projects) · [all repositories](https://github.com/Sufyan-m?tab=repositories)
+### Weather Forecaster
+A weather application powered by the Open-Meteo API.
 
-## How I build
+More projects and experiments: [all repositories](https://github.com/Sufyan-m?tab=repositories) · [python-mini-projects](https://github.com/Sufyan-m/python-mini-projects)
 
-1. **Build** — Turn a small, practical idea into a working program.
-2. **Understand** — Trace what the code is doing instead of guessing.
-3. **Experiment** — Try new libraries, APIs, and approaches.
-4. **Improve** — Debug, refactor, and bring what I learned into the next project.
+## What I’m learning
 
-## Currently learning
-
-- Deeper Python fundamentals and standard-library tools
-- Reliable automation scripts, CLI utilities, and API integrations
-- Systematic problem-solving and debugging edge cases
-- Git workflows, clear documentation, and maintainable project structure
+- Building stronger Python fundamentals and maintainable applications
+- Backend development and reliable API integrations
+- Web scraping and automation workflows
+- AI-powered applications and practical information retrieval
+- Open-source collaboration and software engineering workflows
 
 ## Open source
 
-I’m working toward contributing to open-source software by exploring real codebases and learning how collaborative projects are built and maintained.
+I enjoy learning from real-world codebases and contributing to projects like the Free Public APIs Hub. I’m continuing to grow my skills in collaborative development, clear documentation, and maintainable code.
 
 ## GitHub activity
 
@@ -70,4 +66,4 @@ I’m working toward contributing to open-source software by exploring real code
 - GitHub: [@Sufyan-m](https://github.com/Sufyan-m)
 - Instagram: [@sufyan__here__](https://www.instagram.com/sufyan__here__/)
 
-*Built with curiosity, consistency, and code that works.*
+*Learning by building, contributing, and improving one project at a time.*
