@@ -1,8 +1,8 @@
 # Sufyan
 
-**ICS Student · Beginner Python Developer · Aspiring Software Engineer**
+**ICS Student · Beginner Python Developer · **
 
-> Learning by building practical projects, experimenting, and improving one step at a time.
+> 
  
 [![GitHub](https://img.shields.io/badge/GitHub-Sufyan--m-161B22?style=flat-square&logo=github&logoColor=F0F6FC)](https://github.com/Sufyan-m)
 [![Python](https://img.shields.io/badge/Learning-Python-161B22?style=flat-square&logo=python&logoColor=58A6FF)](https://www.python.org/)
@@ -10,17 +10,19 @@
 
 ## About Me
 
-I'm an ICS student from Pakistan and a beginner Python developer who enjoys learning through hands-on projects. I build small, practical applications, experiment with unfamiliar tools, and improve my understanding through debugging and practice.
+I'm an ICS student from Pakistan who likes exploring how things work and turning ideas into small projects. I spend most of my coding time experimenting with Python, trying new things, and figuring stuff out along the way.
 
 I'm interested in Python development, REST API integration, web scraping, automation, desktop GUI applications, and backend engineering.
 
-## Skills I'm Developing
 
-- Python
-- REST API integration
-- Web scraping with BeautifulSoup
-- Tkinter and CustomTkinter
-- Git and GitHub
+## 🎓 Education
+
+**Intermediate in Computer Science (ICS)**
+
+- **Year:** First Year
+- **Focus:** Computer Science & Programming
+- **Board:** BIEK, Karachi
+  
 
 ## My Projects
 
@@ -38,14 +40,13 @@ A collection of small Python projects used to practice programming concepts and 
 
 Explore [all of my repositories](https://github.com/Sufyan-m?tab=repositories).
 
-## What I'm Learning
+## Tools I've Used
 
-- Python fundamentals and standard library tools
-- Backend development concepts
-- REST API integration
-- Web scraping and automation
-- Writing cleaner and more maintainable code
-- Git workflows and open-source collaboration
+- Python
+- Python Standard Library
+- Requests & JSON
+- Git & GitHub
+- CustomTkinter (project experience)
 
 
 ![GitHub contribution graph](https://raw.githubusercontent.com/Sufyan-m/Sufyan-m/output/github-contribution-grid-snake-dark.svg)
