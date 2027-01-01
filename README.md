@@ -47,12 +47,10 @@ Explore [all of my repositories](https://github.com/Sufyan-m?tab=repositories).
 - Writing cleaner and more maintainable code
 - Git workflows and open-source collaboration
 
-## GitHub Activity
 
 ![GitHub contribution graph](https://raw.githubusercontent.com/Sufyan-m/Sufyan-m/output/github-contribution-grid-snake-dark.svg)
 
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sufyan-m&theme=github_dark)
-![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sufyan-m&theme=github_dark)
+
 
 ![Contribution streak](https://streak-stats.demolab.com?user=Sufyan-m&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E)
 
