@@ -52,11 +52,8 @@ Explore [all of my repositories](https://github.com/Sufyan-m?tab=repositories).
 
 
 
-![Contribution streak](https://streak-stats.demolab.com?user=Sufyan-m&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E)
 
-## Connect
 
-- GitHub: [@Sufyan-m](https://github.com/Sufyan-m)
-- Instagram: [@sufyan__here__](https://www.instagram.com/sufyan__here__/)
 
-*Learning, building, and improving one project at a time.*
+
+# Learning, building, and improving 
