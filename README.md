@@ -1,6 +1,6 @@
 # Sufyan
 
-**ICS Student · Beginner Python Developer · **
+**ICS Student · Beginner Python Developer**
 
 > 
  
