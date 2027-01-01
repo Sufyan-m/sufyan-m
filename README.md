@@ -11,6 +11,8 @@
 [![Instagram](https://img.shields.io/badge/Instagram-sufyan__here__-161B22?style=flat-square&logo=instagram&logoColor=E4405F)](https://www.instagram.com/sufyan__here__/)
 
 </div>
+
+
 ## About Me
 
 I'm an ICS student from Pakistan who likes exploring how things work and turning ideas into small projects. I spend most of my coding time experimenting with Python, trying new things, and figuring stuff out along the way.
