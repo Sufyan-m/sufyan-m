@@ -27,11 +27,7 @@ I'm interested in Python development, REST API integration, web scraping, automa
 ## My Projects
 
 ### [Free Public APIs Hub](https://github.com/Sufyan-m/free-public-apis-hub)
-A curated collection of keyless public APIs, with documentation and a Python CLI testing tool.
-
-### [Folder Organizer GUI](https://github.com/Sufyan-m/folder-organizer-gui)
-A Python desktop application built with CustomTkinter that organizes files into folders, with drag-and-drop support and undo functionality.
-
+A tested collection of 50+ free, no-key public APIs across Anime, Gaming, Crypto, Weather, and AI
 ### [Currency Converter](https://github.com/Sufyan-m/Currency-Converter)
 A Python application that uses an exchange-rate API to convert currencies.
 
@@ -40,16 +36,30 @@ A collection of small Python projects used to practice programming concepts and 
 
 Explore [all of my repositories](https://github.com/Sufyan-m?tab=repositories).
 
-## Tools I've Used
+## 🛠️ Technical Skills
 
-- Python
-- Python Standard Library
-- Requests & JSON
-- Git & GitHub
-- CustomTkinter (project experience)
+| Category | Skills |
+|:---|:---|
+| **Language** | Python |
+| **Python** | Standard Library, File Handling, JSON, CSV |
+| **API & Data** | HTTP Requests, JSON Response Handling |
+| **Development** | CLI Applications, Error Handling |
+| **Tools** | Git, GitHub, VS Code |
 
+## 🚀 Currently Exploring
+
+- Improving Python Project Structure
+- Working with Public APIs
+- Writing Cleaner, More Readable Code
+- Exploring Open-Source Contributions
 
 ![GitHub contribution graph](https://raw.githubusercontent.com/Sufyan-m/Sufyan-m/output/github-contribution-grid-snake-dark.svg)
+
+---
+
+## 💡 Beyond the Code
+
+Always curious about how things work, experimenting with new ideas, and learning through building.
 
 
 
