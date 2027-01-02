@@ -33,6 +33,9 @@ I'm interested in Python development, REST API integration, web scraping, automa
 
 ### [Free Public APIs Hub](https://github.com/Sufyan-m/free-public-apis-hub)
 A tested collection of 50+ free, no-key public APIs across Anime, Gaming, Crypto, Weather, and AI
+
+🌐 [Open the live website](https://sufyan-m.github.io/free-public-apis-hub/) · [View the source](https://github.com/Sufyan-m/free-public-apis-hub)
+
 ### [Currency Converter](https://github.com/Sufyan-m/Currency-Converter)
 A Python application that uses an exchange-rate API to convert currencies.
 
